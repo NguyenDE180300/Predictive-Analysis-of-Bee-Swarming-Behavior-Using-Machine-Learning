@@ -1,0 +1,58 @@
+[
+  {
+    "dataset": "mfcc_features_buzz1",
+    "train_rows": 12600,
+    "validation_rows": 3600,
+    "test_rows": 4841,
+    "recording_group_overlap": false,
+    "labels": [
+      "None_swarming",
+      "Swarming"
+    ],
+    "feature_count": 13,
+    "selected_by": "validation macro-F1",
+    "validation_selected_model": "SVM (RBF)",
+    "validation_macro_f1": 0.7767961418019882,
+    "held_out_test_metrics": {
+      "dataset": "mfcc_features_buzz1",
+      "model": "SVM (RBF)",
+      "split": "Test",
+      "n_samples": 4841,
+      "accuracy": 0.7605866556496592,
+      "balanced_accuracy": 0.7597629045473167,
+      "precision_macro": 0.7704462324181826,
+      "recall_macro": 0.7597629045473167,
+      "f1_macro": 0.7579842142247621,
+      "f1_weighted": 0.7581967642216162,
+      "roc_auc": 0.7299733715690291
+    }
+  },
+  {
+    "dataset": "mfcc_features_buzz2",
+    "train_rows": 19002,
+    "validation_rows": 4449,
+    "test_rows": 11200,
+    "recording_group_overlap": false,
+    "labels": [
+      "None_swarming",
+      "Swarming"
+    ],
+    "feature_count": 13,
+    "selected_by": "validation macro-F1",
+    "validation_selected_model": "Extra Trees",
+    "validation_macro_f1": 0.9415151872130076,
+    "held_out_test_metrics": {
+      "dataset": "mfcc_features_buzz2",
+      "model": "Extra Trees",
+      "split": "Test",
+      "n_samples": 11200,
+      "accuracy": 0.9819642857142857,
+      "balanced_accuracy": 0.9819642857142856,
+      "precision_macro": 0.9825197373251735,
+      "recall_macro": 0.9819642857142856,
+      "f1_macro": 0.9819590937761904,
+      "f1_weighted": 0.9819590937761903,
+      "roc_auc": 0.9973297831632653
+    }
+  }
+]
